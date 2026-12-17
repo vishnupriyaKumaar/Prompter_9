@@ -1,0 +1,47 @@
+{
+  "name": "prompter-9",
+  "private": true,
+  "version": "2.3.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "dev:phone": "vite --host --mode phone"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/lora": "^5.3.1",
+    "@fontsource-variable/noto-sans-tamil": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@mediabunny/aac-encoder": "^1.66.8",
+    "@mediapipe/face_mesh": "^0.4.1633559619",
+    "@tiptap/extension-highlight": "^3.35.2",
+    "@tiptap/pm": "^3.35.2",
+    "@tiptap/react": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "cfb": "^1.2.2",
+    "firebase": "^13.5.1",
+    "idb": "^8.0.4",
+    "lucide-react": "^1.92.0",
+    "mammoth": "^1.13.1",
+    "mediabunny": "^1.66.8",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "fake-indexeddb": "^6.2.9",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
