@@ -108,7 +108,7 @@ export function Swatches({ label, value, colors, onChange }) {
 
 export function Page({ title, intro, actions, children, wide }) {
   useEffect(() => {
-    document.title = `${title} | Prompter 9`;
+    document.title = `${title} | Prompter9`;
   }, [title]);
   return (
     <main className={`mx-auto w-full px-4 pb-[calc(6.5rem+env(safe-area-inset-bottom))] pt-5 sm:px-6 md:pb-14 md:pt-9 lg:px-10 ${wide ? 'max-w-[1400px]' : 'max-w-[1160px]'}`}>

@@ -105,7 +105,7 @@ function Studio({ script }) {
   const recording = phase === 'recording' || phase === 'paused';
 
   useEffect(() => {
-    document.title = 'Recording studio | Prompter 9';
+    document.title = 'Recording studio | Prompter9';
   }, []);
   useEffect(() => {
     const mode = look.mode === 'voice' && !usesVoice ? 'timed' : look.mode;

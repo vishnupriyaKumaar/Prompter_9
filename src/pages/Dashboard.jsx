@@ -13,7 +13,7 @@ export default function Dashboard() {
   const scripts = useData(listScripts);
   const recordings = useData(listRecordings);
   useEffect(() => {
-    document.title = 'Prompter 9';
+    document.title = 'Prompter9';
   }, []);
   if (!scripts || !recordings) return null;
   const latest = scripts.find((s) => s.words);

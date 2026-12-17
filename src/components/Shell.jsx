@@ -21,7 +21,7 @@ export default function Shell() {
       <aside className="sticky top-0 hidden h-dvh flex-col overflow-y-auto border-r border-line/70 bg-[#0a0617]/80 px-2.5 pb-5 pt-[max(1.25rem,env(safe-area-inset-top))] md:flex lg:px-4">
         <div className="flex items-center gap-3 max-lg:justify-center lg:px-1">
           <img src="./logo-mark.svg" alt="" className="logo size-14" />
-          <span className="text-[1.35rem] font-bold [font-stretch:118%] max-lg:sr-only">Prompter 9</span>
+          <span className="text-[1.35rem] font-bold [font-stretch:118%] max-lg:sr-only">Prompter9</span>
         </div>
         <NavLink to="/studio" className="mt-6 flex shrink-0 items-center justify-center gap-2 rounded-xl bg-cue font-semibold text-black transition-colors hover:bg-[#ffe067] max-lg:flex-col max-lg:gap-1 max-lg:py-2.5 max-lg:text-xs lg:h-12">
           <Video size={20} aria-hidden /> <span className="lg:hidden">Record</span><span className="max-lg:hidden">Start recording</span>
@@ -41,7 +41,7 @@ export default function Shell() {
       <div className="min-w-0">
         <div className="flex items-center gap-2.5 px-4 pt-[max(0.9rem,env(safe-area-inset-top))] md:hidden">
           <img src="./logo-mark.svg" alt="" className="logo size-12" />
-          <span className="text-xl font-bold [font-stretch:118%]">Prompter 9</span>
+          <span className="text-xl font-bold [font-stretch:118%]">Prompter9</span>
         </div>
         <Outlet />
       </div>

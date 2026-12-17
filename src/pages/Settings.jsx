@@ -43,7 +43,7 @@ export default function Settings() {
               <Progress value={Math.min(1, space.used / space.limit)} label="Storage used" />
               <p className="num"><b className="text-2xl font-bold">{formatBytes(space.used)}</b> <span className="text-mute">used of 50 GB</span></p>
               {space.device < space.limit && <p className="num text-sm text-mute">This browser allows about {formatBytes(space.device)} on this device, so it will fill up before 50 GB. A device with more storage gives you the full amount.</p>}
-              {isApple && !installed && <Notice tone="warn">On iPhone and iPad, add Prompter 9 to your Home Screen before you record. Safari can delete a site’s data after seven days without a visit. Tap Share, then Add to Home Screen, and use the app from there.</Notice>}
+              {isApple && !installed && <Notice tone="warn">On iPhone and iPad, add Prompter9 to your Home Screen before you record. Safari can delete a site’s data after seven days without a visit. Tap Share, then Add to Home Screen, and use the app from there.</Notice>}
             </>
           )}
         </Section>
